@@ -62,3 +62,64 @@ class InvalidInputFailure extends Failure {
   InvalidInputFailure([String? msg])
       : super('${AppMessages.error.invalidInput}: ${msg ?? ''}');
 }
+
+// ==== Falhas específicas de Adventure ====
+
+class AdventureStreamFailure extends Failure {
+  AdventureStreamFailure([String? msg])
+      : super(msg ?? AppMessages.error.adventureStreamError);
+}
+
+class AdventureCreateFailure extends Failure {
+  AdventureCreateFailure([String? msg])
+      : super(msg ?? AppMessages.error.adventureCreateError);
+}
+
+class AdventureUpdateFailure extends Failure {
+  AdventureUpdateFailure([String? msg])
+      : super(msg ?? AppMessages.error.adventureUpdateError);
+}
+
+class AdventureDeleteFailure extends Failure {
+  AdventureDeleteFailure([String? msg])
+      : super(msg ?? AppMessages.error.adventureDeleteError);
+}
+
+class AdventureNotFoundFailure extends Failure {
+  AdventureNotFoundFailure([String? msg])
+      : super(msg ?? AppMessages.error.adventureNotFound);
+}
+
+class AdventurePermissionFailure extends Failure {
+  AdventurePermissionFailure([String? msg])
+      : super(msg ?? AppMessages.error.adventurePermissionError);
+}
+
+class AdventureValidationFailure extends Failure {
+  AdventureValidationFailure([String? msg])
+      : super(msg ?? AppMessages.error.adventureValidationError);
+}
+
+class AdventureImageFailure extends Failure {
+  AdventureImageFailure([String? msg])
+      : super(msg ?? AppMessages.error.adventureImageError);
+}
+
+class AdventureNetworkFailure extends Failure {
+  AdventureNetworkFailure([String? msg])
+      : super(msg ?? AppMessages.error.adventureNetworkError);
+}
+
+class LocationFailure extends Failure {
+  LocationFailure([String? msg])
+      : super(msg ?? AppMessages.error.locationError);
+}
+
+class ImagePickFromGalleryFailure extends Failure {
+  ImagePickFromGalleryFailure([String? msg])
+      : super(msg ?? AppMessages.error.imagePickErrorFromGallery);
+}
+class ImageCaptureWithCameraFailure extends Failure {
+  ImageCaptureWithCameraFailure([String? msg])
+      : super(msg ?? AppMessages.error.imageCaptureErrorWithCamera);
+}

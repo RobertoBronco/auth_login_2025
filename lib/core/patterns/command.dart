@@ -1,5 +1,6 @@
-import 'result.dart';
 import 'package:signals_flutter/signals_flutter.dart';
+
+import 'result.dart';
 
 // Interface base para comandos
 abstract interface class ICommand<Success, Error> {
